@@ -1,4 +1,4 @@
-# GUI Walkthrough
+# GUI (View Mode) Walkthrough
 
 ***
 
@@ -37,7 +37,7 @@ Using the "Specify confidence threshold option" will set a minimum confidence sc
 
 
 
-# Editing Tool Walkthrough
+# Editing (Edit Mode) Walkthrough
 
 
 ## Starting Annotation Editing Mode
