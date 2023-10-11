@@ -22,7 +22,7 @@ pip install pipenv
 export PATH=$PATH:/home/[your_username]/.local/bin/
 ​
 //Navigate to src directory
-cd LVT/src
+cd ReBound/src
 ​
 //Finally, install dependencies
 pipenv install
