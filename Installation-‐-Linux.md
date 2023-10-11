@@ -3,7 +3,7 @@
 
 ### Clone the repository
 ```
-git clone https://github.com/nicorev/LVT
+git clone https://github.com/meharkhurana03/ReBound
 ```
 > **_NOTE:_** If any command doesn't exist, run sudo apt-get install <command> for Debian based systems
 
