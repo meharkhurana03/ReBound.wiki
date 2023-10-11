@@ -3,11 +3,11 @@ The main wiki can be found [here](https://github.com/ajedgley/ReBound/wiki). **P
 
 ## Guides
 * [Installation - Linux](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-Linux)
-* Installation - Windows
+* [Installation - Windows](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-Windows)
 * Conversion tools
 * ReBound data format
 * 2D Box Annotation - GUI & Editing Walkthrough
-* 2D Mask Annotation - GUI & Editing Walkthrough
+* [2D Mask Annotation - GUI & Editing Walkthrough](https://github.com/meharkhurana03/ReBound/wiki/2D-Mask-Annotation-%E2%80%90-GUI-&-Editing-Walkthrough)
 
 ## Docs
 ### 2D Box Annotation
