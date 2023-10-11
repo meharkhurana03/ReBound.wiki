@@ -1,7 +1,4 @@
 # GUI Walkthrough
---- ###  Video Walkthrough
---- Find a video walkthrough here:
---- [GUI Video Walkthrough](https://youtu.be/wKShXYItl-I)
 
 ***
 
