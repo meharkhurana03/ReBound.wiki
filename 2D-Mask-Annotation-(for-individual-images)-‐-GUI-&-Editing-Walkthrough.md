@@ -5,11 +5,11 @@
 ## Running the application
 While in the /src directory, you can use the following command to run the app:
 
-**Linux - Bash**
+#### Linux - Bash
 ```
 pipenv run python3 mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
-**Windows - Command Prompt. Git Bash is not recommended**
+#### Windows - Command Prompt. Git Bash is not recommended
 ```
 pipenv run python mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
