@@ -63,6 +63,9 @@ To open the annotation editing mode, navigate to the menu bar. Under the tools m
 
   * **Confidence**: Set the confidence of a predicted mask as 101, to mark this predicted mask for active learning.
 
+#### Timer
+  * Click on the 'Set Timer' button to reset the timer (updates to this timer may not be continuous, but the outputs will be correct). The output JSON file stores the Annotation Start and End times when either of the 'Save' buttons are clicked and can be used at a later stage for analysis.
+
 * **Exit Annotation Mode**: Exits annotation mode. If any changes have been made to the scene without saving, a confirmation window will display
 
 ***
