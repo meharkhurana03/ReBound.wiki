@@ -9,12 +9,12 @@ While in the /src directory, you can use the following command to run the app:
 ```
 pipenv run python3 mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
-The Ground Truth annotations file may either be an old output file or a path to store the new outputs.
+The Ground Truth annotations file may either be an old output file to be edited or a path to store the new outputs.
 #### Windows - Command Prompt. Git Bash is not recommended
 ```
 pipenv run python mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
-The Ground Truth annotations file may either be an old output file or a path to store the new outputs.
+The Ground Truth annotations file may either be an old output file to be edited or a path to store the new outputs.
 
 > **_NOTE:_** You may have to switch to "pipenv run python" or "pipenv run python3" depending on your python setup.
 
