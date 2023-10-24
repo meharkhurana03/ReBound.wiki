@@ -22,7 +22,7 @@ export PATH=$PATH:/home/[your_username]/.local/bin/
 //Navigate to src directory
 cd ReBound/src
 
-//install geos, libomp via brew
+//install geos, libomp via homebrew
 brew install geos
 brew install libomp
 ​
