@@ -36,6 +36,7 @@ pip install pipenv
 ```
 While in ReBound/src directory
 pipenv install
+// if this fails, run `pipenv install --skip-lock`
 ```
 ### Finished
 Now that all dependencies are installed, you are ready to use the GUI application.
