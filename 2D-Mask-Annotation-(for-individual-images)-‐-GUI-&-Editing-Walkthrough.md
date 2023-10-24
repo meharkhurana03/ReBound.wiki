@@ -9,10 +9,13 @@ While in the /src directory, you can use the following command to run the app:
 ```
 pipenv run python3 mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
+The Ground Truth annotations file may either be an old output file or a path to store the new outputs.
 #### Windows - Command Prompt. Git Bash is not recommended
 ```
 pipenv run python mask_lct_image.py -f <Path_To_Image> -o <Path_To_Ground_Truth_Annotations>.json [-p <Path_To_Predicted_Annotations>.json]
 ```
+The Ground Truth annotations file may either be an old output file or a path to store the new outputs.
+
 > **_NOTE:_** You may have to switch to "pipenv run python" or "pipenv run python3" depending on your python setup.
 
 ### Page Layout
@@ -49,7 +52,7 @@ To open the annotation editing mode, navigate to the menu bar. Under the tools m
   * **Toggle Predicted or GT**: Toggle between viewing the predicted and ground truth annotations.
 
 #### Add/Delete
-  * **Add Mask**: Activates the Add Mask functionality. Click anywhere on the RGB image to start adding an annotation. A white line shows the next polygon edge for reference. Click again to add a new vertex. Keep clicking to add new vertices to the polygon. Finish adding the polygon by double-clicking at the last vertex.
+  * **Add Mask**: **Please make sure to add a class label first, when starting annotation from scratch.** This button activates the Add Mask functionality. Click anywhere on the RGB image to start adding an annotation. A white line shows the next polygon edge for reference. Click again to add a new vertex. Keep clicking to add new vertices to the polygon. Finish adding the polygon by double-clicking at the last vertex. The new mask takes the last selected class label, and this label can be changed by selecting the appropriate one while the mask is selected.
   * **Delete Mask**: Click on the edge of any mask in the RGB image to select it. Click on the Delete Mask button to delete it.
 
 #### Properties
@@ -70,7 +73,7 @@ To open the annotation editing mode, navigate to the menu bar. Under the tools m
 
 ***
 ## Adding a New Annotation
-New annotations will be automatically set to the first annotation class in the class list. Activate the Add Mask functionality by clicking the Add Mask button. Now, click anywhere on the RGB image to start adding an annotation. A white line shows the next polygon edge for reference. Click again to add a new vertex. Keep left-clicking to add new vertices to the polygon. Finish adding the polygon by double-clicking at the last vertex.
+New annotations will be automatically set to the first annotation class in the class list. Activate the Add Mask functionality by clicking the Add Mask button. Now, click anywhere on the RGB image to start adding an annotation. A white line shows the next polygon edge for reference. Click again to add a new vertex. Keep left-clicking to add new vertices to the polygon. Finish adding the polygon by double-clicking at the last vertex. The new mask takes the last selected class label, and this label can be changed by selecting the appropriate one while the mask is selected.
 
 ## Selecting an Annotation
 * To select an annotation in the scene, just click at any edge of the annotation. When a mask is selected, the polygon will be highlighted. In addition, under the properties section of the control window, the annotation class and type of the selected mask will be visible.
