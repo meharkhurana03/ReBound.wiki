@@ -73,7 +73,7 @@ To open the annotation editing mode, navigate to the menu bar. Under the tools m
 
   * **Confidence**: Set the confidence of a predicted mask as 101, to mark this predicted mask for active learning.
 
-* **Edit Annotation Mode**: Exits annotation mode. If any changes have been made to the scene without saving, a confirmation window will display
+* **Exit Annotation Mode**: Exits annotation mode. If any changes have been made to the scene without saving, a confirmation window will display
 
 ***
 ## Adding a New Annotation
