@@ -7,11 +7,11 @@ While in the /src directory, you can use the following command to run the app:
 
 ### Linux - Bash
 ```
-pipenv run python3 lct.py -f <Path_To_ReBound_Data_Format_Directory>/<scene-name>
+pipenv run python3 mask_lct.py -f <Path_To_ReBound_Data_Format_Directory>/<scene-name>
 ```
 ### Windows - Command Prompt. Git Bash is not recommended
 ```
-pipenv run python lct.py -f <Path_To_ReBound_Data_Format_Directory>/<scene-name>
+pipenv run python mask_lct.py -f <Path_To_ReBound_Data_Format_Directory>/<scene-name>
 ```
 > **_NOTE:_** You may have to switch to "pipenv run python" or "pipenv run python3" depending on your python setup.
 
