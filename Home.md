@@ -8,7 +8,7 @@ The main wiki can be found [here](https://github.com/ajedgley/ReBound/wiki). **P
 * ReBound data format
 * 2D Box Annotation - GUI & Editing Walkthrough
 * [2D Mask Annotation - GUI & Editing Walkthrough](https://github.com/meharkhurana03/ReBound/wiki/2D-Mask-Annotation-%E2%80%90-GUI-&-Editing-Walkthrough)
-* 2D Mask Annotation for individual images
+* [2D Mask Annotation for individual images](https://github.com/meharkhurana03/ReBound/wiki/2D-Mask-Annotation-(for-individual-images)-%E2%80%90-GUI-&-Editing-Walkthrough)
 
 ## Docs
 ### 2D Box Annotation
