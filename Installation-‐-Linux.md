@@ -26,6 +26,7 @@ cd ReBound/src
 ​
 //Finally, install dependencies
 pipenv install
+// if this fails, try running `pipenv install --skip-lock`
 ```
 > **_NOTE:_** Adding the export line to your .bashrc ensures that all new shells have the correct environment variable setup
 
