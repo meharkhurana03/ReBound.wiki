@@ -9,7 +9,7 @@ git clone https://github.com/meharkhurana03/ReBound
 
 ### Check your python version
 
-Our tool supports python 3.6-3.8
+This fork has been tested on python3.8, may also work on python3.6/7
 ```
 python3 --version
 ```
@@ -26,7 +26,6 @@ cd ReBound/src
 ​
 //Finally, install dependencies
 pipenv install
-// if this fails, please run `pipenv install --skip-lock`
 ```
 > **_NOTE:_** Adding the export line to your .bashrc ensures that all new shells have the correct environment variable setup
 
