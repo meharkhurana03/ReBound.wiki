@@ -79,3 +79,10 @@ New annotations will be automatically set to the first annotation class in the c
 * To select an annotation in the scene, just click at any edge of the annotation. When a mask is selected, the polygon will be highlighted. In addition, under the properties section of the control window, the annotation class and type of the selected mask will be visible.
 * Simply drag a vertex to resize an annotation polygon, or change its annotation class using the control window (The polygon will change color to the selected annotation class).
 
+
+# Keyboard Shortcuts
+
+- Ctrl + A to add masks
+- Ctrl + D to deselect masks
+- Del/Delete key to delete masks
+
