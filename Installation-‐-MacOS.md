@@ -29,6 +29,10 @@ brew install libomp
 //Finally, install dependencies
 pipenv install
 // if this fails, please run `pipenv install --skip-lock`
+
+
+// If you're unable to find the pipenv location, you can run:
+python3 -m pipenv install
 ```
 > **_NOTE:_** Adding the export line to your .bashrc ensures that all new shells have the correct environment variable setup
 
