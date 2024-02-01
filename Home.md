@@ -3,8 +3,8 @@ The main wiki can be found [here](https://github.com/ajedgley/ReBound/wiki). **P
 
 ## Guides
 * [Installation - Linux](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-Linux)
-* [Installation - Windows](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-Windows)
-* [Installation - MacOS](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-MacOS)
+* [Installation - Windows](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-Windows) > Broken on windows as of Feb 1 2024
+* [Installation - MacOS](https://github.com/meharkhurana03/ReBound/wiki/Installation-%E2%80%90-MacOS) > Broken on macOS as of Feb 1 2024
 * Conversion tools
 * ReBound data format
 * 2D Box Annotation - GUI & Editing Walkthrough
